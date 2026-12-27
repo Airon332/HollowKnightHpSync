@@ -1,0 +1,10 @@
+<Project>
+    <PropertyGroup>
+        <!-- Fill in your path to the references, for example: "[steam]\steamapps\common\Hollow Knight\hollow_knight_Data\Managed" -->
+        <References>.\lib</References>
+        <!-- HKMP.dll is expected at "$(References)\Mods\HKMP\HKMP.dll". Uncomment to use another path. -->
+        <!-- <HkmpDll>$(References)\Mods\HKMP\HKMP.dll</HkmpDll> -->
+        <!-- Fill in the output directory of the build, for example: "[steam]\steamapps\common\Hollow Knight\hollow_knight_Data\Managed\Mods\HpSync" -->
+        <OutputDirectory>.\dist</OutputDirectory>
+    </PropertyGroup>
+</Project>
