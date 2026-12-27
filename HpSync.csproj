@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <Import Project="LocalBuildProperties_example.props" Condition="!Exists('LocalBuildProperties.props')"/>
+    <Import Project="LocalBuildProperties.props" Condition="Exists('LocalBuildProperties.props')"/>
+
+    <PropertyGroup>
+        <RootNamespace>HpSync</RootNamespace>
+        <AssemblyName>HpSync</AssemblyName>
+        <TargetFramework>net472</TargetFramework>
+        <LangVersion>5</LangVersion>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+        <HkmpDll Condition="'$(HkmpDll)' == ''">$(References)\Mods\HKMP\HKMP.dll</HkmpDll>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="src\*.cs"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(References)\Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="HKMP">
+            <HintPath>$(HkmpDll)</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="MMHOOK_Assembly-CSharp">
+            <HintPath>$(References)\MMHOOK_Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="MMHOOK_PlayMaker">
+            <HintPath>$(References)\MMHOOK_PlayMaker.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Newtonsoft.Json">
+            <HintPath>$(References)\Newtonsoft.Json.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="PlayMaker">
+            <HintPath>$(References)\PlayMaker.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>$(References)\UnityEngine.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>$(References)\UnityEngine.CoreModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.Physics2DModule">
+            <HintPath>$(References)\UnityEngine.Physics2DModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <SourceFiles Include="$(TargetDir)$(AssemblyName).dll"/>
+        <Dest Include="$(OutputDirectory)"/>
+    </ItemGroup>
+    <Target Name="PostBuild" AfterTargets="PostBuildEvent" Condition="'$(OutputDirectory)' != ''">
+        <Copy SourceFiles="@(SourceFiles)" DestinationFolder="%(Dest.FullPath)"/>
+    </Target>
+</Project>
