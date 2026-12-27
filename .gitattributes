@@ -1,0 +1,9 @@
+# Единые переводы строк LF в репозитории и в рабочей копии
+* text=auto eol=lf
+
+# Бинарные файлы
+*.dll binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.ico binary
