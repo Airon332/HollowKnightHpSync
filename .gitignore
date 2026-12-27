@@ -1,0 +1,24 @@
+# Архивы релизов прикрепляются к GitHub Releases, а не коммитятся в репозиторий
+*.zip
+*.rar
+*.7z
+
+# Локальная инструкция по загрузке на GitHub
+КАК_ЗАГРУЗИТЬ_НА_GITHUB.txt
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Visual Studio / IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+bin/
+obj/
