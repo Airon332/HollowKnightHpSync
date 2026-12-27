@@ -34,7 +34,7 @@ For fuller world synchronization (map, benches, bosses, doors, levers, walls and
 
 [Lumafly](https://github.com/themulhima/lumafly) is a modding installer for Hollow Knight 1.5.
 Using [this link](https://themulhima.github.io/Lumafly?download) will automatically download the correct version of the Lumafly installer for your OS.
-Lumafly installs the Modding API for you and can install HKMP and other mods from its catalog. HpSync itself is not in the Lumafly catalog, so install it manually as described below.
+Lumafly installs the Modding API for you and can install HKMP and other mods from its catalog.
 
 ### Manual install
 
