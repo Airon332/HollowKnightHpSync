@@ -1,0 +1,23 @@
+{
+  "Scope": "All",
+  "LargeHpThreshold": 80,
+  "SnapshotIntervalMs": 250,
+  "MinSnapshotIntervalMs": 50,
+  "ScanIntervalMs": 1000,
+  "SkipScanAtBench": true,
+  "SuppressHostSoulGain": true,
+  "SyncBossMovement": true,
+  "SyncBossAttacks": true,
+  "SyncBossSubFsms": false,
+  "BossUpdateIntervalMs": 50,
+  "SyncElevators": true,
+  "SyncGhostStart": true,
+  "SyncHornetBarbs": true,
+  "SyncRegularEnemyAttacks": false,
+  "BossHpPerExtraPlayer": 0.5,
+  "BossTargetSwitchSeconds": 0.0,
+  "ShareBossCredit": false,
+  "ClientLiftCall": true,
+  "ExtraSyncedNames": [],
+  "VerboseLogging": false
+}
